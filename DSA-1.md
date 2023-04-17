@@ -1,19 +1,9 @@
 1>SORT AN ARRAY AND PUT IN OTHER FILE.
+
 #include <stdio.h>
 
 #include <stdlib.h>
 
-void print(int a[5])
-
-{
-   for(int i=0;i<5;i++)
-
-   {
-
-    printf("%d ",a[i]);
-
-   }
-}
 
 int main()
 {
@@ -33,7 +23,7 @@ int main()
    {
     scanf("%d",&a[i]);
    }
-  print(a);
+ 
 
   for(int i=0;i<5;i++)
    {
@@ -56,12 +46,16 @@ int main()
       for(int j=i+1;j<5;j++)
       {
           if(b[j]<b[i])
+
           temp=b[j];
+
           b[j]=b[i];
+
           b[i]=temp;
+
       }
   }
-  print(b);
+
 
    for(int i=0;i<5;i++)
 
