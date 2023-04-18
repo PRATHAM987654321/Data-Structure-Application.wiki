@@ -4,8 +4,8 @@
 
 #include <stdlib.h>
 
-
 int main()
+
 {
    FILE *fp,*fp1;
 
@@ -20,31 +20,45 @@ int main()
    printf("enter the array element");
 
    for(i=0;i<5;i++)
+
    {
+
     scanf("%d",&a[i]);
+
    }
  
 
   for(int i=0;i<5;i++)
+
    {
+
    fprintf(fp,"%d ",a[i]);
 
    }
+
    fclose(fp);
 
   fp=fopen("file1.txt","r");
 
   for(i=0;i<5;i++)
+
  {
+
      fscanf(fp,"%d",&b[i]);
+
  }
 
   fp1=fopen("file2.txt","w");
 
+
   for(i=0;i<5;i++)
+
   {
+
       for(int j=i+1;j<5;j++)
+
       {
+
           if(b[j]<b[i])
 
           temp=b[j];
@@ -54,6 +68,7 @@ int main()
           b[i]=temp;
 
       }
+
   }
 
 
@@ -65,6 +80,7 @@ int main()
 
 
    }
+
    fclose(fp);
 
 
