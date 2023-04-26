@@ -1,19 +1,20 @@
 1>SORT AN ARRAY AND PUT IN OTHER FILE.
 
-#include <stdio.h>
+# include <stdio.h>
 
 #include <stdlib.h>
 
 int main()
 
 {
-   FILE *fp,*fp1;
+
+   FILE *fp,*fp1;  //DECLEARING FILE POINTER 
 
    int temp;
 
-   fp=fopen("file1.txt","w");
+   fp=fopen("file1.txt","w");  //OPEN THE FILE IN READ MODE
 
-   int a[5],b[5];
+   int a[5],b[5];      //DECLEARING THE ARRAY
 
    int i=0;
 
@@ -23,7 +24,7 @@ int main()
 
    {
 
-    scanf("%d",&a[i]);
+    scanf("%d",&a[i]);    //READING THE DATA IN ARRAYS.
 
    }
  
@@ -32,7 +33,7 @@ int main()
 
    {
 
-   fprintf(fp,"%d ",a[i]);
+   fprintf(fp,"%d ",a[i]);   //PRINTING THE ARRAY IN FILE
 
    }
 
@@ -44,14 +45,14 @@ int main()
 
  {
 
-     fscanf(fp,"%d",&b[i]);
+     fscanf(fp,"%d",&b[i]);   //READING DATA FROM THE FILE AND STORING IN ANOTHER ARRAY
 
  }
 
   fp1=fopen("file2.txt","w");
 
 
-  for(i=0;i<5;i++)
+  for(i=0;i<5;i++)   //SORTING OF ARRAY
 
   {
 
@@ -94,7 +95,7 @@ int main()
 #include <stdlib.h>
 
 
-void sort(int a[],int n,FILE *fp)
+void sort(int a[],int n,FILE *fp)  //SORTING OF ARRAY
 
 {
     for(int i=0;i<n-1;i++)
@@ -135,7 +136,7 @@ int main()
 
     FILE *fp;
 
-    fp=fopen("test.txt","w");
+    fp=fopen("test.txt","w");  //OPEN THE FILE IN WRITE MODE 
 
     if(fp==NULL)
     {
@@ -152,14 +153,14 @@ int main()
     for(int i=0;i<n;i++)
 
     {
-        a[i]=rand()%100;
+        a[i]=rand()%100;   //GENERATION OF RANDOM NUMBER.
 
     }
 
     for(int i=0;i<n;i++)
 
     {
-        fprintf(fp,"%d ",a[i]);
+        fprintf(fp,"%d ",a[i]);     //PRINTING THE DATA IN FILE.
 
     }
     fclose(fp);
@@ -185,10 +186,10 @@ int main()
 
 #include <time.h>
 
-void sort(int b[],int m)
+void sort(int b[],int m)  //SORTING THE ARRAY
 
 {
-    for(int i=0;i<m-1;i++)
+    for(int i=0;i<m-1;i++)  //RUNNIG FOR LOOP TILL THE END
 
     {
         for(int j=0;j<m-i-1;j++)
@@ -226,7 +227,7 @@ int main()
     int a[n];
     for(int i=0;i<n;i++)
     {
-        a[i]=rand()%100;
+        a[i]=rand()%100; //RANDOM NUMBER GENERATION
     }
     fp=fopen("test2.txt","w");
     if(fp==NULL)
